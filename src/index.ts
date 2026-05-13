@@ -43,7 +43,7 @@ import {
 
 const server = new McpServer({
   name: "boondmanager-mcp-server",
-  version: "1.0.0",
+  version: "1.3.4",
 });
 
 // Register all domain tools

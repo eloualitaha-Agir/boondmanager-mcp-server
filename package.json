@@ -1,7 +1,7 @@
 {
   "name": "boondmanager-mcp-server",
   "version": "1.3.4",
-  "description": "MCP Server for BoondManager API - Resources, Candidates & CRM",
+  "description": "MCP Server for BoondManager API - 156 tools across 36 domains for ERP/CRM data",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "type": "module",

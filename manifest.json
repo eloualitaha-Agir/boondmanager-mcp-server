@@ -3,7 +3,7 @@
   "name": "boondmanager-mcp-server",
   "display_name": "BoondManager MCP Server",
   "version": "1.3.4",
-  "description": "MCP Server for BoondManager API - 158 tools across 36 domains for ERP/CRM data",
+  "description": "MCP Server for BoondManager API - 156 tools across 36 domains for ERP/CRM data",
   "author": {
     "name": "Silamir",
     "url": "https://github.com/fauguste/boondmanager-mcp-server"
